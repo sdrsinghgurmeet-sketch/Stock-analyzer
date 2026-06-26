@@ -1,0 +1,39 @@
+  <svg width="220" height="220" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+    <!-- Gradient definition -->
+    <defs>
+      <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#ff4da6"/>
+        <stop offset="100%" stop-color="#00ff99"/>
+      </linearGradient>
+      <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#ff4da6"/>
+        <stop offset="100%" stop-color="#00ff99"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Circular gradient ring -->
+    <circle cx="110" cy="80" r="70" stroke="url(#ringGradient)" stroke-width="10" fill="none"/>
+
+    <!-- Ascending bars -->
+    <rect x="60" y="110" width="15" height="40" fill="#E53935"/>
+    <rect x="85" y="95" width="15" height="55" fill="#FDBD35"/>
+    <rect x="110" y="75" width="15" height="75" fill="#43A047"/>
+    <rect x="135" y="55" width="15" height="95" fill="#2E7D32"/>
+
+    <!-- Upward arrow -->
+    <path d="M55 120 L150 40 L160 50" stroke="black" stroke-width="4" fill="none"
+          marker-end="url(#arrowhead)"/>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="black"/>
+    </marker>
+
+    <!-- Text -->
+    <text x="110" y="190" font-size="20" font-family="Arial" text-anchor="middle" fill="url(#textGradient)">
+      Stock Analyzer
+    </text>
+    <text x="110" y="210" font-size="12" font-family="Arial" text-anchor="middle" fill="#aaa">
+      Insights & Analysis for Your Investments
+    </text>
+  </svg>
+
+
